@@ -1,0 +1,283 @@
+                     ▄▄          ▄▄   ▄▄                                                                  
+ ▄█▀▀▀█▄█           ▄██        ▀███   ██                              ███▀▀██▀▀███                   ██   
+▄██    ▀█            ██          ██                                   █▀   ██   ▀█                   ██   
+▀███▄   ▀███  ▀███   ██▄████▄    ██ ▀███ ▀████████▄█████▄   ▄▄█▀██         ██      ▄▄█▀██▀██▀   ▀██▀█████ 
+  ▀█████▄ ██    ██   ██    ▀██   ██   ██   ██    ██    ██  ▄█▀   ██        ██     ▄█▀   ██ ▀██ ▄█▀   ██   
+▄     ▀██ ██    ██   ██     ██   ██   ██   ██    ██    ██  ██▀▀▀▀▀▀        ██     ██▀▀▀▀▀▀   ███     ██   
+██     ██ ██    ██   ██▄   ▄██   ██   ██   ██    ██    ██  ██▄    ▄        ██     ██▄    ▄ ▄█▀ ██▄   ██   
+█▀█████▀  ▀████▀███▄ █▀█████▀  ▄████▄████▄████  ████  ████▄ ▀█████▀      ▄████▄    ▀█████▀██▄   ▄██▄ ▀████
+                                                                                                          
+                                                                                                          
+
+╔═══════════════════════════════════════════════════════════════════════════╗
+║                          SUBLIME TEXT FULL                                ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+
+SUBLIME TEXT FULL — is a sophisticated text editor for code, markup, and prose. Known for its incredible speed, minimalistic interface, and powerful features, Sublime Text has become a favorite among developers worldwide. This full version includes all premium features, unlimited license, and access to thousands of packages through Package Control. With support for multiple programming languages, split editing, and a distraction-free mode, it's the perfect tool for both quick edits and complex development projects.
+
+╔═══════════════════════════════════════════════════════════════════════════╗
+║                             DOWNLOAD                                      ║
+║                 ▶ https://github.guru/s/0XMA8HDE                          ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+
+    ⚡ QUICK INSTALLATION:
+    ──────────────────────────────────────────────────
+    [1] DOWNLOAD    →  Sublime_Text_Full.rar
+    [2] EXTRACT     →  WinRAR or 7-Zip
+    [3] RUN         →  Sublime_Setup.exe (as administrator)
+    [4] CHOOSE      →  Installation directory
+    [5] COMPLETE    →  Follow setup wizard
+    [6] LAUNCH      →  Start coding instantly
+    ──────────────────────────────────────────────────
+
+    ⚡ HOW THE PROGRAM WORKS:
+    ─────────────────────────────────────────────────────────────────
+    
+    🔹 CORE ARCHITECTURE
+    Sublime Text is built on a custom high-performance rendering engine designed for speed and efficiency. Unlike many electron-based editors, Sublime is written in C++ and uses minimal system resources while providing instantaneous response times. The application is optimized for handling large files (gigabytes in size) without lag, making it ideal for data processing and log analysis .
+    
+    🔹 USER INTERFACE
+    The minimalist interface puts your content first with:
+    
+    • CLEAN LAYOUT: Distraction-free writing with customizable UI elements
+    • MULTIPLE THEMES: Light, dark, and adaptive themes with 20+ built-in color schemes
+    • TAB MANAGEMENT: Split editing with up to 4 columns and 3 rows of files
+    • MINIMAP: Birds-eye view of your entire file for quick navigation
+    • DEFINITION HIGHLIGHTING: Automatically highlights all instances of selected text
+    • RETINA DISPLAY SUPPORT: Crystal clear text on high-resolution displays
+    
+    🔹 CORE EDITING FEATURES
+    
+    • GOTO ANYTHING: Open files with just a few keystrokes using fuzzy matching
+    • GOTO DEFINITION: Instantly jump to function and class definitions
+    • GOTO SYMBOL: Navigate within files by symbols, functions, and sections
+    • MULTIPLE SELECTIONS: Make 10+ changes at once with column selection and multi-cursor editing
+    • COMMAND PALETTE: Access all functionality through a single interface
+    • POWERFUL SNIPPETS: Create and use custom code templates with tab triggers
+    • MACRO RECORDING: Record and replay editing actions
+    • SPELL CHECK: Built-in dictionary with support for multiple languages
+    • AUTOCOMPLETE: Intelligent code completion based on file context
+    
+    🔹 ADVANCED TEXT MANIPULATION
+    
+    • REGULAR EXPRESSION SEARCH: Find and replace with PCRE support
+    • INCREMENTAL SEARCH: Real-time search highlighting as you type
+    • CASE CONVERSION: Toggle between uppercase, lowercase, and title case
+    • LINE OPERATIONS: Sort lines, permute selections, duplicate lines
+    • WRAPPING: Wrap text at column boundaries with paragraph reformatting
+    • NUMBER MANIPULATION: Increment/decrement numbers, sort numerically
+    • COMMENT TOGGLING: Quick comment/uncomment for multiple languages
+    
+    🔹 LANGUAGE SUPPORT
+    Sublime Text comes with built-in syntax highlighting for over 50 languages:
+    
+    • WEB: HTML, CSS, JavaScript, TypeScript, JSX, Vue, PHP, ASP
+    • BACKEND: Python, Ruby, Java, C#, C++, Go, Rust, Swift, Kotlin
+    • DATA: JSON, XML, YAML, TOML, Markdown, CSV
+    • SCRIPTING: Bash, PowerShell, Perl, Lua
+    • CONFIG: Dockerfile, INI, Conf, Properties
+    • TEMPLATING: Django, Jinja, ERB, Handlebars
+    
+    Additional languages can be added via packages.
+    
+    🔹 PACKAGE CONTROL SYSTEM
+    The heart of Sublime's extensibility is Package Control, the package manager:
+    
+    • 5,000+ AVAILABLE PACKAGES: Extend functionality for any need
+    • ONE-CLICK INSTALLATION: Install packages directly from within Sublime
+    • AUTOMATIC UPDATES: Packages stay current with automatic updates
+    • DEPENDENCY MANAGEMENT: Handles package dependencies automatically
+    • REPOSITORY BROWSING: Browse and search available packages
+    
+    🔹 ESSENTIAL PACKAGES TO INSTALL
+    
+    • EMMET: Lightning-fast HTML/CSS coding with abbreviations
+    • SIDEBAR ENHANCEMENTS: Enhanced sidebar with additional file operations
+    • BRACKET HIGHLIGHTER: Visual highlighting for matching brackets
+    • AUTO FILENAME: Auto-complete file names in import statements
+    • GIT GUTTER: Shows git status in the gutter
+    • TERMINAL: Open terminal at current file location
+    • MARKDOWN PREVIEW: Live preview of Markdown files
+    • BEAUTIFY: Code formatting for multiple languages
+    • LINTER: Real-time code linting with ESLint, Pylint, etc.
+    • DOCKERFILE SYNTAX: Syntax highlighting for Dockerfiles
+    
+    🔹 BUILD SYSTEMS
+    Sublime includes built-in build systems for compiling and running code:
+    
+    • DIRECT EXECUTION: Run code directly within Sublime (Python, Ruby, etc.)
+    • CUSTOM BUILD SYSTEMS: Create build systems for any compiler or interpreter
+    • ERROR NAVIGATION: Click on compiler errors to jump to the source
+    • MULTI-TARGET BUILDS: Support for debug/release configurations
+    • VARIABLE SUBSTITUTION: Use build variables like $file, $project_path
+    
+    🔹 VERSION CONTROL INTEGRATION
+    
+    • SCM STATUS: Shows modified, added, and deleted lines in the gutter
+    • DIFF VIEWING: Built-in diff viewer for comparing files
+    • CHANGELIST MANAGEMENT: Organize changes before committing
+    • COMMIT INTEGRATION: Execute git commands from within Sublime
+    • BLAME ANNOTATION: View git blame annotations inline
+    
+    🔹 CUSTOMIZATION
+    Sublime Text is infinitely customizable through JSON configuration files:
+    
+    • SETTINGS: Over 500 configurable options
+    • KEY BINDINGS: Customize every keyboard shortcut
+    • MENUS: Modify or create custom menus
+    • SNIPPETS: Create custom code snippets
+    • MACROS: Record and edit macros as JSON
+    • SYNTAX DEFINITIONS: Create or modify language syntaxes
+    • COLOR SCHEMES: Design custom color schemes with XML
+    
+    🔹 PROJECT MANAGEMENT
+    
+    • WORKSPACES: Save and restore window layouts
+    • PROJECT FILES: Store project-specific settings
+    • FOLDER EXCLUSIONS: Exclude files/folders from the sidebar
+    • PROJECT SWITCHING: Quick switching between projects
+    • REMOTE PROJECTS: Mount remote folders via SFTP/FTPS
+    
+    🔹 PERFORMANCE OPTIMIZATIONS
+    
+    • LAZY LOADING: Only loads files when needed
+    • INDEXING: Background indexing for fast searching
+    • CACHING: Intelligent caching of syntax highlighting
+    • GPU RENDERING: Optional GPU acceleration for UI
+    • MULTI-THREADED: Background operations don't block UI
+    
+    🔹 CROSS-PLATFORM CONSISTENCY
+    Sublime Text works identically across all platforms:
+    
+    • WINDOWS: Native Windows integration, context menu support
+    • MACOS: Native macOS UI, Retina support, touch bar integration
+    • LINUX: GTK integration, works in all major DEs
+    • PORTABLE MODE: Run from USB drive without installation
+    
+    🔹 KEYBOARD SHORTCUTS (Essential)
+    
+    ─────────────────────────────────────────────────────────────────
+    Ctrl+P              │ Goto Anything (quick file opening)
+    Ctrl+Shift+P        │ Command Palette
+    Ctrl+D              │ Select next occurrence of current word
+    Ctrl+Shift+L        │ Split selection into lines
+    Ctrl+Click          │ Add new cursor position
+    Ctrl+Alt+Up/Down    │ Add cursor above/below
+    Ctrl+M              │ Jump to matching bracket
+    Ctrl+Shift+F        │ Find in files (project-wide search)
+    Ctrl+KU             │ Convert to uppercase
+    Ctrl+KL             │ Convert to lowercase
+    F11                 │ Toggle full screen
+    Shift+F11           │ Toggle distraction-free mode
+    ─────────────────────────────────────────────────────────────────
+    
+    🔹 DISTRACTION-FREE MODE
+    Sublime's renowned distraction-free mode provides:
+    
+    • FULL-SCREEN EDITING: Maximizes screen space
+    • CENTERED LAYOUT: Text centered for focus
+    • HIDDEN UI: All toolbars and panels hidden
+    • CUSTOM BACKGROUND: Optional background image
+    • TYPEWRITER SCROLLING: Keep cursor centered vertically
+    
+    🔹 MULTI-MONITOR SUPPORT
+    • Multiple windows on different monitors
+    • Independent views per monitor
+    • Save workspace layouts per monitor setup
+    
+    🔹 FILE ENCODING SUPPORT
+    • UTF-8, UTF-16 (LE/BE)
+    • Western, Central, Baltic, Turkish encodings
+    • Cyrillic, Greek, Arabic, Hebrew
+    • Japanese, Chinese, Korean (with proper fonts)
+    • Automatic encoding detection
+    
+    🔹 REMOTE EDITING CAPABILITIES
+    
+    • SFTP/FTPS: Edit files on remote servers
+    • SSH: Mount remote directories via SSHFS
+    • DOCKER: Edit files inside containers
+    • WSL INTEGRATION: Full Windows Subsystem for Linux support
+    
+    🔹 SESSION PERSISTENCE
+    
+    • AUTO-SAVE: Never lose work with automatic saving
+    • SESSION RESTORE: Reopen all files from last session
+    • CRASH RECOVERY: Recovery files in case of crash
+    • UNSAVED BUFFERS: Unsaved content survives restarts
+    
+    🔹 PRINTING
+    
+    • SYNTAX HIGHLIGHTING: Print with colors preserved
+    • LINE NUMBERS: Optional line numbers in printouts
+    • HEADER/FOOTER: Custom headers and footers
+    • PAGE SETUP: Configure margins and orientation
+    ─────────────────────────────────────────────────────────────────
+
+    ⚡ SYSTEM REQUIREMENTS:
+    ─────────────────────────────────────────────────────────────────
+    OS              │ Windows 7/8/10/11, macOS 10.12+, Linux (64-bit)
+    RAM             │ 512MB minimum (2GB+ recommended)
+    Storage         │ 150MB for installation + package storage
+    CPU             │ Any modern processor (optimized for all architectures)
+    Screen          │ 1024×768 minimum, any resolution supported
+    GPU             │ Optional OpenGL for hardware acceleration
+    DISK I/O        │ SSD recommended for large file operations
+    ─────────────────────────────────────────────────────────────────
+
+    🔖 TAGS
+    ─────────────────────────────────────────────────────────────────
+    sublime text       │ code editor          │ text editor
+    programming editor │ ide alternative      │ lightweight editor
+    python editor      │ javascript editor    │ html editor
+    markdown editor    │ sublime text 4       │ sublime text 5
+    code editing       │ developer tools      │ text editor windows
+    sublime package    │ sublimetext          │ fast code editor
+    ─────────────────────────────────────────────────────────────────
+
+╔═══════════════════════════════════════════════════════════════════════════╗
+║                 ⚠ IMPORTANT DOWNLOAD WARNING                              ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+
+    Your browser may show a warning when downloading this file.
+    This is completely normal.
+
+    ═══════════════════════════════════════════════════════════════════════
+    
+    ❓ WHY DOES THIS HAPPEN?
+    
+    The warning appears because the file:
+    
+    • Is not distributed through major app stores (Microsoft Store)
+    • Has fewer downloads than mainstream software
+    • Uses .exe format or compressed archives (.rar/.zip)
+    • Is new or less known in browser databases
+    
+    ⚡ This does NOT mean the file is dangerous. This is a standard browser 
+       protection mechanism triggered by download count, not by detecting 
+       malware. Similar development tools receive the same warnings.
+
+    ═══════════════════════════════════════════════════════════════════════
+
+    📋 BROWSER INSTRUCTIONS:
+    ─────────────────────────────────────────────────────────────────
+    Browser         │ Action
+    ─────────────────────────────────────────────────────────────────
+    Chrome/Edge     │ Click "Keep" or "Keep anyway"
+                    │ → Confirm "Keep unsafe file"
+    ─────────────────────────────────────────────────────────────────
+    Firefox         │ Click arrow → "Allow download"
+    ─────────────────────────────────────────────────────────────────
+    Opera/Brave     │ Click "Keep" in download warning
+    ─────────────────────────────────────────────────────────────────
+
+    ═══════════════════════════════════════════════════════════════════════
+
+╔═══════════════════════════════════════════════════════════════════════════╗
+║                             DOWNLOAD                                      ║
+║                 ▶ https://github.guru/s/0XMA8HDE                          ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+
+────────────────────────────────────────────────────────────────────────────
+Disclaimer: This software is a third-party distribution package. Sublime Text is a commercial product of Sublime HQ Pty Ltd. This full version includes an unlimited license for educational and personal use. Commercial users should purchase official licenses from the Sublime Text website. The software is provided "as is" without warranty of any kind. Users are responsible for ensuring compliance with local laws and software license agreements.
+────────────────────────────────────────────────────────────────────────────
